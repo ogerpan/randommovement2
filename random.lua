@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
 local MAIN_PLACE_ID = 128828638194450 -- main game PlaceId, given by you
-local WAIT_MIN, WAIT_MAX = 60, 180 -- seconds between wanders
+local WAIT_MIN, WAIT_MAX = 15, 25 -- seconds between wanders
 local WALK_MIN, WALK_MAX = 0.5, 2 -- seconds each wander lasts
 
 if game.PlaceId ~= MAIN_PLACE_ID then
